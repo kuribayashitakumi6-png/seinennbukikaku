@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light" style=""><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>長岡商工会議所青年部（YEG）プロジェクト企画立案テンプレート</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <style>
+      @media print {
+        .no-print { display: none !important; }
+        .page-break { page-break-before: always; }
+        body { padding: 10px 20px; }
+        .section-badge { display: none; }
+        hr { display: none; }
+      }
+
+      :root {
+        --yeg-navy: #1a3a5c;
+        --yeg-gold: #c8a84b;
+        --placeholder-color: #999;
+        --guide-bg: #e6f3ff;
+        --guide-border: #99c2ff;
+      }
+
+      body {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 32px 80px;
+        position: relative;
+        box-sizing: border-box;
+        font-family: 'MS Mincho', 'Hiragino Mincho ProN', serif;
+        color: #333;
+        background-color: #fff;
+        line-height: 1.6;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: 'MS Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
+        color: var(--yeg-navy);
+      }
+
+      h1 {
+        font-size: 1.5rem;
+        text-align: center;
+        border-bottom: 2px solid var(--yeg-navy);
+        padding-bottom: 10px;
+        margin-bottom: 30px;
+      }
+
+      h2 {
+        font-size: 1.2rem;
+        border-left: 5px solid var(--yeg-gold);
+        padding-left: 10px;
+        margin-top: 30px;
+        margin-bottom: 15px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+        font-size: 0.95rem;
+      }
+
+      th,
+      td {
+        border: 1px solid #000;
+        padding: 8px 12px;
+      }
+
+      th {
+        background-color: #f5f5f5;
+        text-align: left;
+        font-weight: bold;
+        color: var(--yeg-navy);
+      }
+
+      .text-right {
+        text-align: right;
+      }
+      .text-center {
+        text-align: center;
+      }
+      .placeholder {
+        color: var(--placeholder-color);
+      }
+
+      .guide-box {
+        background-color: var(--guide-bg);
+        border: 1px solid var(--guide-border);
+        padding: 10px 15px;
+        margin-bottom: 20px;
+        font-size: 0.85rem;
+        font-family: 'MS Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
+        color: #004085;
+      }
+
+      .guide-title {
+        font-weight: bold;
+        margin-bottom: 5px;
+      }
+
+      .approval-table {
+        width: auto;
+        float: right;
+        margin-bottom: 20px;
+      }
+
+      .approval-table th,
+      .approval-table td {
+        text-align: center;
+        width: 100px;
+        padding: 5px;
+      }
+
+      .approval-table .stamp-area {
+        height: 60px;
+      }
+
+      .clearfix::after {
+        content: '';
+        clear: both;
+        display: table;
+      }
+
+      .document-section {
+        margin-bottom: 60px;
+        page-break-after: always;
+      }
+
+      .document-section:last-child {
+        page-break-after: auto;
+      }
+
+      .letter-header {
+        margin-bottom: 30px;
+      }
+
+      .letter-body {
+        text-indent: 1em;
+        margin-bottom: 30px;
+      }
+
+      .letter-ki {
+        text-align: center;
+        font-size: 1.2rem;
+        margin: 20px 0;
+      }
+
+      .letter-ijou {
+        text-align: right;
+        margin-top: 20px;
+      }
+
+      ul {
+        list-style-type: none;
+        padding-left: 20px;
+      }
+
+      .resume-list > li {
+        font-weight: bold;
+        margin-bottom: 15px;
+      }
+
+      .resume-list ol {
+        font-weight: normal;
+        list-style-type: none;
+        padding-left: 20px;
+        margin-top: 5px;
+      }
+
+      hr {
+        border: 0;
+        border-top: 2px dashed #ccc;
+        margin: 40px 0;
+      }
+
+      /* ヘッダーバナー */
+      .yeg-header {
+        background: linear-gradient(135deg, var(--yeg-navy) 0%, #2a5080 100%);
+        color: #fff;
+        padding: 24px 32px;
+        margin: -32px -80px 40px -80px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+      .yeg-header .logo-mark {
+        font-size: 2.5rem;
+        font-weight: 900;
+        color: var(--yeg-gold);
+        font-family: 'Arial Black', sans-serif;
+        letter-spacing: -2px;
+        line-height: 1;
+      }
+      .yeg-header .header-text h1 {
+        color: #fff;
+        font-size: 1.15rem;
+        margin: 0 0 4px 0;
+        border: none;
+        padding: 0;
+        font-family: 'MS Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
+      }
+      .yeg-header .header-text p {
+        margin: 0;
+        font-size: 0.8rem;
+        color: rgba(255,255,255,0.75);
+      }
+      .yeg-header .print-btn {
+        margin-left: auto;
+        background: var(--yeg-gold);
+        color: #1a3a5c;
+        border: none;
+        padding: 10px 22px;
+        font-size: 0.9rem;
+        font-weight: bold;
+        border-radius: 4px;
+        cursor: pointer;
+        font-family: 'MS Gothic', sans-serif;
+      }
+      .yeg-header .print-btn:hover { background: #e0bb58; }
+
+      /* セクションバッジ */
+      .section-badge {
+        display: inline-block;
+        background: var(--yeg-navy);
+        color: #fff;
+        font-size: 0.78rem;
+        font-family: 'MS Gothic', sans-serif;
+        padding: 3px 14px;
+        border-radius: 20px;
+        margin-bottom: 16px;
+        letter-spacing: 1px;
+      }
+      .section-badge.gold { background: var(--yeg-gold); color: var(--yeg-navy); }
+      .section-badge.green { background: #2e7d32; }
+
+      /* TOC ナビ */
+      .toc-nav {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 32px;
+        flex-wrap: wrap;
+      }
+      .toc-nav a {
+        background: #f0f4f8;
+        border: 2px solid var(--yeg-navy);
+        color: var(--yeg-navy);
+        padding: 8px 18px;
+        border-radius: 4px;
+        text-decoration: none;
+        font-size: 0.88rem;
+        font-family: 'MS Gothic', sans-serif;
+        font-weight: bold;
+        transition: background 0.2s;
+      }
+      .toc-nav a:hover { background: var(--yeg-navy); color: #fff; }
+
+      /* 使い方ガイド */
+      .usage-guide {
+        background: #fff8e1;
+        border: 2px solid var(--yeg-gold);
+        border-radius: 6px;
+        padding: 16px 20px;
+        margin-bottom: 36px;
+      }
+      .usage-guide h3 {
+        color: #7a5c00;
+        margin: 0 0 10px 0;
+        font-size: 0.95rem;
+      }
+      .usage-guide ol {
+        margin: 0;
+        padding-left: 20px;
+        font-size: 0.88rem;
+        color: #5a4000;
+        line-height: 1.9;
+      }
+
+      /* フローステップ */
+      .flow-steps {
+        display: flex;
+        gap: 0;
+        margin: 20px 0 36px 0;
+        flex-wrap: wrap;
+      }
+      .flow-step {
+        background: var(--yeg-navy);
+        color: #fff;
+        padding: 10px 16px;
+        font-size: 0.78rem;
+        font-family: 'MS Gothic', sans-serif;
+        position: relative;
+        margin-right: 18px;
+        flex: 1;
+        min-width: 110px;
+        text-align: center;
+      }
+      .flow-step::after {
+        content: '▶';
+        position: absolute;
+        right: -16px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--yeg-gold);
+        font-size: 1.1rem;
+      }
+      .flow-step:last-child::after { display: none; }
+      .flow-step .step-num {
+        font-size: 1.1rem;
+        font-weight: 900;
+        color: var(--yeg-gold);
+        display: block;
+      }
+    </style>
+  </head>
+  <body style="">
+
+    <!-- ヘッダーバナー -->
+    <div class="yeg-header no-print">
+      <div class="logo-mark">YEG</div>
+      <div class="header-text">
+        <h1>長岡商工会議所青年部（YEG）プロジェクト企画立案テンプレート集</h1>
+        <p>企画書 ／ 案内文 ／ レジメ　― 3点セット ―</p>
+      </div>
+      <button class="print-btn" onclick="window.print()">🖨️ 印　刷</button>
+    </div>
+
+    <!-- 使い方ガイド -->
+    <div class="usage-guide no-print">
+      <h3>�� このテンプレートの使い方</h3>
+      <ol>
+        <li>灰色の <span class="placeholder">［　　］</span> 部分を、実際のプロジェクト内容に書き換えてご使用ください。</li>
+        <li>3つのテンプレート（企画書・案内文・レジメ）がこのページにセットになっています。</li>
+        <li>印刷時は「🖨️ 印刷」ボタンを押すと、ガイド表示を除いた書類形式で出力されます。</li>
+        <li>各テンプレートは改ページされて印刷されます。</li>
+      </ol>
+    </div>
+
+    <!-- プロジェクト企画の流れ -->
+    <div class="no-print">
+      <div style="font-family: 'MS Gothic', sans-serif; font-size: 0.85rem; font-weight: bold; color: var(--yeg-navy); margin-bottom: 10px;">■ プロジェクト企画の流れ</div>
+      <div class="flow-steps">
+        <div class="flow-step"><span class="step-num">①</span>アイデア発案</div>
+        <div class="flow-step"><span class="step-num">②</span>企画書作成</div>
+        <div class="flow-step"><span class="step-num">③</span>委員会承認</div>
+        <div class="flow-step"><span class="step-num">④</span>案内文配信</div>
+        <div class="flow-step"><span class="step-num">⑤</span>プロジェクト実施</div>
+        <div class="flow-step"><span class="step-num">⑥</span>報告書提出</div>
+      </div>
+    </div>
+
+    <!-- TOCナビ -->
+    <div class="toc-nav no-print">
+      <a href="#kikakusho">📄 企画書テンプレート</a>
+      <a href="#annaibun">✉️ 案内文テンプレート</a>
+      <a href="#resume">📝 レジメテンプレート</a>
+    </div>
+
+    <!-- ================= 企画書テンプレート ================= -->
+    <div class="document-section" id="kikakusho">
+      <div class="section-badge">📄 テンプレート①　企画書</div>
+      <div class="text-right" style="margin-bottom: 20px">
+        令和<span class="placeholder">［○］</span>年<span class="placeholder">［○］</span>月<span class="placeholder">［○］</span>日
+      </div>
+
+      <h1>長岡商工会議所青年部　プロジェクト企画書</h1>
+
+      <div class="clearfix" style="overflow: hidden;">
+        <table class="approval-table">
+          <tbody><tr>
+            <th>作 成</th>
+            <th>審 査</th>
+            <th>承 認</th>
+            <th>承 認</th>
+          </tr>
+          <tr>
+            <td style="font-size: 0.8rem">ＰＪリーダー</td>
+            <td style="font-size: 0.8rem">ＰＪ企画サポート副委員長</td>
+            <td style="font-size: 0.8rem">ＰＪ企画サポート委員長</td>
+            <td style="font-size: 0.8rem">ＰＪ企画サポート担当理事</td>
+          </tr>
+          <tr>
+            <td class="stamp-area"></td>
+            <td class="stamp-area"></td>
+            <td class="stamp-area"></td>
+            <td class="stamp-area"></td>
+          </tr>
+          <tr>
+            <td><span class="placeholder">［氏名］</span></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody></table>
+      </div>
+
+      <table>
+        <tbody><tr>
+          <th style="width: 25%">プロジェクト名</th>
+          <td style="font-weight: bold; font-size: 1.1rem">
+            <span class="placeholder">［プロジェクト名を記入してください］</span>プロジェクト
+          </td>
+        </tr>
+      </tbody></table>
+
+      <div class="guide-box">
+        <div class="guide-title">ヒント：趣旨目的の書き方</div>
+        ・現状の課題は何か？<br>
+        ・なぜこのプロジェクトをやるのか？<br>
+        ・参加者にどうなってほしいか？（目的）<br>
+        ・YEG組織にどのような効果をもたらすか？
+      </div>
+
+      <table>
+        <tbody><tr>
+          <th style="width: 25%">趣旨目的</th>
+          <td>
+            <span class="placeholder">
+              ［現状の課題や背景を記入します。］<br><br>
+              本プロジェクトは、［何を学ぶ/体験する］ことで、会員一人ひとりが［どのような状態になるか］を目的とします。<br><br>
+              また、［どのような活動］を通じて、青年部活動の質の向上と、会員同士の連携強化を図り、より魅力的で活発な組織運営へとつなげていきます。
+            </span>
+          </td>
+        </tr>
+        <tr>
+          <th>実施内容・テーマ</th>
+          <td>
+            <ul>
+              <li>・<span class="placeholder">［実施内容１（例：事例紹介・課題共有）］</span></li>
+              <li>・<span class="placeholder">［実施内容２（例：企画立案の基本など）］</span></li>
+              <li>・<span class="placeholder">［実施内容３（例：参加者同士の意見交換・交流懇親会）］</span></li>
+            </ul>
+          </td>
+        </tr>
+        <tr>
+          <th>期　間</th>
+          <td>
+            令和<span class="placeholder">［○］</span>年<span class="placeholder">［○］</span>月<span class="placeholder">［○］</span>日（<span class="placeholder">［曜日］</span>）<br>
+            <span class="placeholder">［講習会］［19：00］</span>～<span class="placeholder">［20：15］</span><br>
+            <span class="placeholder">［懇親会］［20：45］</span>～<span class="placeholder">［22：30］</span>
+          </td>
+        </tr>
+        <tr>
+          <th>場　所</th>
+          <td>
+            <span class="placeholder">［講習会］</span>：<span class="placeholder">［○○商工会議所 ○○会議室］</span><br>
+            <span class="placeholder">［懇親会］</span>：<span class="placeholder">［○○市内飲食店］</span><br>
+            ※参加者へは後日両会場の詳細をお知らせします。
+          </td>
+        </tr>
+        <tr>
+          <th>参加対象</th>
+          <td>
+            長岡商工会議所青年部正会員　<span class="placeholder">［○○○］</span>名<br>
+            賛助会員　<span class="placeholder">［○○］</span>名<br>
+            （令和<span class="placeholder">［○］</span>年<span class="placeholder">［○］</span>月<span class="placeholder">［○］</span>日時点）
+          </td>
+        </tr>
+        <tr>
+          <th>参加予定人数</th>
+          <td><span class="placeholder">［○○］</span>名</td>
+        </tr>
+        <tr>
+          <th>外部協力者・団体</th>
+          <td><span class="placeholder">［なし / ○○団体・○○氏］</span></td>
+        </tr>
+        <tr>
+          <th>プロジェクトメンバー</th>
+          <td>
+            プロジェクトリーダー：<span class="placeholder">［氏名］</span><br>
+            プロジェクトサブリーダー：<span class="placeholder">［氏名］</span><br>
+            プロジェクトメンバー：<span class="placeholder">［氏名、氏名］</span>
+          </td>
+        </tr>
+      </tbody></table>
+
+      <h2>役割分担</h2>
+      <table>
+        <tbody><tr>
+          <th style="width: 30%">役割</th>
+          <th>担当者</th>
+        </tr>
+        <tr>
+          <td>会場予約</td>
+          <td><span class="placeholder">［氏名］</span></td>
+        </tr>
+        <tr>
+          <td>書類・案内文作成</td>
+          <td><span class="placeholder">［氏名］</span></td>
+        </tr>
+        <tr>
+          <td>進　行</td>
+          <td><span class="placeholder">［氏名］</span></td>
+        </tr>
+        <tr>
+          <td>受付・会計</td>
+          <td><span class="placeholder">［氏名］</span></td>
+        </tr>
+        <tr>
+          <td>会場設営</td>
+          <td><span class="placeholder">［プロジェクトメンバー全員］</span></td>
+        </tr>
+      </tbody></table>
+
+      <table>
+        <tbody><tr>
+          <th style="width: 25%">ＰＲ・募集方法</th>
+          <td><span class="placeholder">［メール配信、青年部公式LINE、エンジェルタッチ等］</span></td>
+        </tr>
+        <tr>
+          <th>備品・調達先</th>
+          <td><span class="placeholder">［筆記用具、プロジェクター、スクリーン等］</span></td>
+        </tr>
+        <tr>
+          <th>会場レイアウト</th>
+          <td><span class="placeholder">［必要に応じて現地指示 / スクール形式 等］</span></td>
+        </tr>
+      </tbody></table>
+
+      <h2>実施までのタイムスケジュール</h2>
+      <table>
+        <tbody><tr>
+          <th style="width: 20%">日　付</th>
+          <th>内　容</th>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［○月○日］</span></td>
+          <td><span class="placeholder">［プロジェクトメンバー打合せ］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［○月○日］</span></td>
+          <td><span class="placeholder">［講師とメンバーにて打合せ］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［○月○日］</span></td>
+          <td><span class="placeholder">［委員会・役員会企画報告］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［○月○日］</span></td>
+          <td><span class="placeholder">［案内文配信］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［○月○日］</span></td>
+          <td><span class="placeholder">［申し込み締め切り］</span></td>
+        </tr>
+        <tr style="background-color: #fff9e6">
+          <td><span class="placeholder">［○月○日］</span></td>
+          <td><strong>プロジェクト実施</strong></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［○月○日］</span></td>
+          <td><span class="placeholder">［委員会へ報告書提出］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［○月○日］</span></td>
+          <td><span class="placeholder">［役員会結果報告］</span></td>
+        </tr>
+      </tbody></table>
+
+      <h2>当日のタイムスケジュール</h2>
+      <div style="margin-bottom: 10px">
+        【<span class="placeholder">［○］</span>月<span class="placeholder">［○］</span>日】
+      </div>
+      <table>
+        <tbody><tr>
+          <th style="width: 15%">時　刻</th>
+          <th>内　容</th>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［18:00］</span></td>
+          <td><span class="placeholder">［プロジェクトメンバー集合・会場設営・受付準備］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［18:30］</span></td>
+          <td><span class="placeholder">［受付開始］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［19:00］</span></td>
+          <td><span class="placeholder">［プロジェクト開始（開会挨拶・趣旨説明）］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［19:05］</span></td>
+          <td><span class="placeholder">［これまでの事例紹介（講師：○○氏）］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［19:35］</span></td>
+          <td><span class="placeholder">［企画立案の基本（講師：○○氏）］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［20:05］</span></td>
+          <td><span class="placeholder">［質疑応答］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［20:15］</span></td>
+          <td><span class="placeholder">［講習会終了、写真撮影、会場片付け、懇親会会場移動］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［20:45］</span></td>
+          <td><span class="placeholder">［懇親会開始］</span></td>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［22:30］</span></td>
+          <td><span class="placeholder">［懇親会終了］</span></td>
+        </tr>
+      </tbody></table>
+
+      <h2>予算表</h2>
+
+      <h3>【収入】</h3>
+      <table>
+        <tbody><tr>
+          <th style="width: 30%">項　目</th>
+          <th style="width: 20%">予算額</th>
+          <th>摘　要</th>
+        </tr>
+        <tr>
+          <td>プロジェクト費</td>
+          <td class="text-right"><span class="placeholder">［0］</span> 円</td>
+          <td><span class="placeholder">［青年部予算より充当等］</span></td>
+        </tr>
+        <tr style="font-weight: bold; background-color: #f9f9f9">
+          <td class="text-center">収入合計</td>
+          <td class="text-right"><span class="placeholder">［0］</span> 円</td>
+          <td></td>
+        </tr>
+      </tbody></table>
+
+      <h3>【支出】</h3>
+      <table>
+        <tbody><tr>
+          <th style="width: 30%">項　目</th>
+          <th style="width: 20%">予算額</th>
+          <th>摘　要</th>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［講習会講師料］</span></td>
+          <td class="text-right"><span class="placeholder">［0］</span> 円</td>
+          <td><span class="placeholder">［○○氏への謝礼等］</span></td>
+        </tr>
+        <tr style="font-weight: bold; background-color: #f9f9f9">
+          <td class="text-center">支出合計</td>
+          <td class="text-right"><span class="placeholder">［0］</span> 円</td>
+          <td></td>
+        </tr>
+      </tbody></table>
+
+      <h3>【受益者負担：参加費】</h3>
+      <table>
+        <tbody><tr>
+          <th style="width: 30%">項　目</th>
+          <th style="width: 20%">金　額</th>
+          <th>摘　要</th>
+        </tr>
+        <tr>
+          <td><span class="placeholder">［懇親会参加費］</span></td>
+          <td class="text-right"><span class="placeholder">［5,000］</span> 円</td>
+          <td><span class="placeholder">［懇親会飲食代として（１人あたり）］</span></td>
+        </tr>
+      </tbody></table>
+
+      <div style="margin-top: 40px; padding: 15px; border: 1px solid #ccc; background-color: #f9f9f9">
+        <strong>（問い合わせ先）</strong><br>
+        プロジェクトリーダー：<span class="placeholder">［氏名］</span>（<span class="placeholder">［090-XXXX-XXXX］</span>）<br>
+        プロジェクトサブリーダー：<span class="placeholder">［氏名］</span>（<span class="placeholder">［090-XXXX-XXXX］</span>）
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- ================= 案内文テンプレート ================= -->
+    <div class="document-section page-break" id="annaibun">
+      <div class="section-badge gold">✉️ テンプレート②　案内文</div>
+      <div class="letter-header">
+        <div class="text-right">
+          令和<span class="placeholder">［○］</span>年<span class="placeholder">［○］</span>月吉日
+        </div>
+
+        <div style="margin-top: 20px">長岡商工会議所青年部会員　各位</div>
+
+        <div class="text-right" style="margin-top: 20px">
+          長岡商工会議所青年部(<span class="placeholder">［年度］</span>)<br>
+          <span class="placeholder">［○○委員会］</span><br>
+          担当理事　<span class="placeholder">［氏名］</span><br>
+          委 員 長　<span class="placeholder">［氏名］</span>
+        </div>
+      </div>
+
+      <h1 style="border: none; margin-top: 40px; font-size: 1.3rem">
+        長岡商工会議所青年部　プロジェクト企画<br>
+        「<span class="placeholder">［プロジェクト名］</span>プロジェクト」のご案内
+      </h1>
+
+      <div class="letter-body">
+        <span class="placeholder">［春暖］</span>の候、会員の皆様におかれましてはますますご清栄のこととお慶び申し上げます。<br>
+        本年度のスローガン「<span class="placeholder">［スローガン］</span>」のもと、新たな一歩を踏み出す機会として「<span class="placeholder">［プロジェクト名］</span>」を開催いたします。<br>
+        本プロジェクトでは、<span class="placeholder">［企画立案から実行・報告までの流れや実践的な考え方を学び、会員一人ひとりが主体的にプロジェクトへ関わるきっかけづくり］</span>を目的としております。<br>
+        これまで一歩踏み出せなかった方も、すでに挑戦されている方も、必ず新たな気づきと次の行動につながる学びを得られる内容です。<br>
+        ぜひ本プロジェクトをきっかけに、次なる一歩を共に踏み出しましょう。皆様のご参加を心よりお待ちしております。
+      </div>
+
+      <div class="text-right">敬具</div>
+
+      <div class="letter-ki">記</div>
+
+      <table style="border: none">
+        <tbody><tr>
+          <th style="width: 20%; border: none; background: none">開 催 日 ：</th>
+          <td style="border: none">
+            令和<span class="placeholder">［○］</span>年<span class="placeholder">［○］</span>月<span class="placeholder">［○］</span>日（<span class="placeholder">［曜日］</span>）
+          </td>
+        </tr>
+        <tr>
+          <th style="border: none; background: none">時　　間 ：</th>
+          <td style="border: none">
+            <span class="placeholder">［19］</span>時<span class="placeholder">［00］</span>分より（受付<span class="placeholder">［18］</span>時<span class="placeholder">［30］</span>分から）
+          </td>
+        </tr>
+        <tr>
+          <th style="border: none; background: none; vertical-align: top">会　　場 ：</th>
+          <td style="border: none">
+            【講習会】<span class="placeholder">［○○商工会議所 ○○会議室］</span><br>
+            【懇親会】<span class="placeholder">［○○市内飲食店］</span><br>
+            （参加者へは後日両会場の詳細をお知らせします。）
+          </td>
+        </tr>
+        <tr>
+          <th style="border: none; background: none; vertical-align: top">会　　費 ：</th>
+          <td style="border: none">
+            金<span class="placeholder">［5,000］</span>円程度　※懇親会に参加される方のみ<br>
+            （前日以降のキャンセルは会費を頂戴いたします）
+          </td>
+        </tr>
+        <tr>
+          <th style="border: none; background: none; vertical-align: top">内　　容 ：</th>
+          <td style="border: none">
+            ・<span class="placeholder">［これまでのプロジェクト事例紹介］</span><br>
+            ・<span class="placeholder">［企画立案の基本］</span><br>
+            ・<span class="placeholder">［参加者同士の意見交換・交流を目的とした懇親会］</span>
+          </td>
+        </tr>
+        <tr>
+          <th style="border: none; background: none; vertical-align: top">講　　師 ：</th>
+          <td style="border: none">
+            <span class="placeholder">［役職・氏名］</span><br>
+            <span class="placeholder">［役職・氏名］</span>
+          </td>
+        </tr>
+        <tr>
+          <th style="border: none; background: none">募集人数 ：</th>
+          <td style="border: none"><span class="placeholder">［○○］</span>名</td>
+        </tr>
+        <tr>
+          <th style="border: none; background: none">持 参 物 ：</th>
+          <td style="border: none"><span class="placeholder">［筆記用具］</span></td>
+        </tr>
+        <tr>
+          <th style="border: none; background: none; vertical-align: top">当日の<br>スケジュール：</th>
+          <td style="border: none">
+            <span class="placeholder">［18］</span>時<span class="placeholder">［30］</span>分　受付開始<br>
+            <span class="placeholder">［19］</span>時<span class="placeholder">［00］</span>分　プロジェクト開始(開会挨拶・趣旨説明)<br>
+            <span class="placeholder">［19］</span>時<span class="placeholder">［05］</span>分　講習会開始<br>
+            　　　　・<span class="placeholder">［事例紹介］</span><br>
+            <span class="placeholder">［19］</span>時<span class="placeholder">［35］</span>分　・<span class="placeholder">［企画立案の基本］</span><br>
+            <span class="placeholder">［20］</span>時<span class="placeholder">［05］</span>分　質疑応答<br>
+            <span class="placeholder">［20］</span>時<span class="placeholder">［15］</span>分　講習会終了、移動<br>
+            <span class="placeholder">［20］</span>時<span class="placeholder">［45］</span>分　懇親会開始<br>
+            <span class="placeholder">［22］</span>時<span class="placeholder">［30］</span>分　懇親会終了
+          </td>
+        </tr>
+      </tbody></table>
+
+      <div style="margin-top: 20px">
+        （窓口）不明点はお問い合わせ下さい。<br>
+        本プロジェクトリーダー　<span class="placeholder">［氏名］</span>（<span class="placeholder">［090-XXXX-XXXX］</span>）<br>
+        同　　サブリーダー　<span class="placeholder">［氏名］</span>（<span class="placeholder">［090-XXXX-XXXX］</span>）
+      </div>
+
+      <div class="letter-ijou">以上</div>
+
+      <div style="margin-top: 30px; border: 1px solid #000; padding: 15px">
+        <strong>【出欠回答方法】</strong><br>
+        出欠管理システム<span class="placeholder">［エンジェルタッチ等］</span>で回答をお願いします。<br>
+        <br>
+        表示される質問画面の回答として<br>
+        「講習会・懇親会に出席します」・「講習会のみ出席します」・「懇親会のみ出席します」・「残念ながら欠席します」のいずれかを選択してご送信下さい。<br>
+        <br>
+        <strong>【回答期限】</strong><br>
+        令和<span class="placeholder">［○］</span>年<span class="placeholder">［○］</span>月<span class="placeholder">［○］</span>日（<span class="placeholder">［曜日］</span>）<br>
+        <br>
+        <small> ※未回答の方には再送配信が届くことがありますので、悪しからずご容赦下さい。 </small>
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- ================= レジメテンプレート ================= -->
+    <div class="document-section page-break" id="resume">
+      <div class="section-badge green">📝 テンプレート③　レジメ</div>
+      <h1 style="border: none; font-size: 1.4rem; margin-bottom: 10px">
+        「<span class="placeholder">［プロジェクト企画を学ぼう！］</span>プロジェクト」
+      </h1>
+      <div class="text-center" style="font-size: 1.2rem; margin-bottom: 40px">
+        －<span class="placeholder">［企画立案の基本］</span>－
+      </div>
+
+      <div class="guide-box">
+        <div class="guide-title">ヒント：レジメ（進行用資料）の構成</div>
+        当日の講習や説明で使用するアジェンダ（目次）です。参加者に配布して進行の目安にします。
+      </div>
+
+      <ul class="resume-list">
+        <li>
+          １．<span class="placeholder">［プロジェクト企画の発案］</span>
+          <ol>
+            <li>（１）<span class="placeholder">［プロジェクト企画の「種」の見つけ方］</span></li>
+            <li>（２）<span class="placeholder">［「種」を趣旨目的などに具体化する方法］</span></li>
+            <li>（３）<span class="placeholder">［○○○○○○○○○○○○］</span></li>
+          </ol>
+        </li>
+
+        <li>
+          ２．<span class="placeholder">［プロジェクト企画書の作成］</span>
+          <ol>
+            <li>（１）<span class="placeholder">［まず決めること］</span></li>
+            <li>（２）<span class="placeholder">［企画書の作り込み（手順）］</span></li>
+            <li>（３）<span class="placeholder">［企画書の作成にあたり工夫していること・気を付けていること］</span></li>
+          </ol>
+        </li>
+
+        <li>
+          ３．<span class="placeholder">［プロジェクト報告書の作成］</span>
+          <ol>
+            <li>
+              （１）<span class="placeholder">［報告書作成のためにプロジェクト実施時に注意すべきこと（写真撮影等）］</span>
+            </li>
+            <li>（２）<span class="placeholder">［報告書の作成にあたり工夫していること・気を付けていること］</span></li>
+          </ol>
+        </li>
+      </ul>
+
+      <div class="letter-ijou" style="margin-top: 60px">以　上</div>
+    </div>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":1,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body></html>
